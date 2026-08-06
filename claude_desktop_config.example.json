@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "enterprise-db-tools": {
+      "command": "D:/mcp_enterprise_db_tools/mcpvenv/Scripts/python.exe",
+      "args": [
+        "D:/mcp_enterprise_db_tools/server.py"
+      ],
+      "env": {
+        "HR_DB_PATH": "D:/mcp_enterprise_db_tools/hr.db"
+      }
+    }
+  }
+}

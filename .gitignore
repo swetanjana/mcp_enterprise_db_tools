@@ -1,0 +1,10 @@
+.mcpvenv/
+mcpvenv/
+.claude/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+hr.db
+.DS_Store
+Thumbs.db
